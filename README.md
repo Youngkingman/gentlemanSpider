@@ -1,3 +1,6 @@
+
+</think>
+
 # gentlemanSpider
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/gojp/goreportcard/blob/master/LICENSE) ![goreport](https://goreportcard.com/badge/github.com/Youngkingman/gentlemanSpider)
@@ -102,16 +105,16 @@ CrawlerSetting:
 - `PageEnd`: 最小为 1， 必须**大于等于** `PageStart`，爬虫结束页面，同上浏览 [这里](https://www.wnacg.com/albums-index-page-1.html)查看最大页数（截至写这句话是7104页）
 - `EnableProxy`: 是否使用代理（使用需要填写`ProxyHost`)，大陆用户填`true`，海外用户填`false`
 - `ProxyHost`: 查看自己电脑的代理，需要带上端口
-- `TagConsumerCount`: 用于收集本子标签的配置，配置完成后会在可执行文件同级目录下创建包含所有标签(`xp`/作者/是否彩页汉化)信息的`activeTag`文件，会一定程度减慢本子的下载，不需要可以设置为0
+- `TagConsumerCount`: 用于收集本子标签的配置，配置完成后会在可执行文件同级目录下创建包含所有标签(`xp`/作者/是否彩页汉化)信息的`activeTags`文件，会一定程度减慢本子的下载，不需要可以设置为0
 - `HonConsumerCount`:必须大于 0，根据程序运行电脑的配置进行设置
 - `HonBuffer`:必须大于 0，
 - `TagBuffer`:若设置了 `TagConsumerCount`则 必须大于 0
 - `EnableFilter`:是否使用标签过滤，`true`为使用，`false`会默认不过滤爬取所有本子
-- `WantedTags`: 你的标签集，需要`EnableFilter`为`true`，每行以`- {yourXP}`的形式对标签进行选取，可以在`activeTag`文件中选取自己所需的标签，最终下载的本子至少会具有你给出的标签集中的一个标签（标签给的越少下载的本子一般会越少）
+- `WantedTags`: 你的标签集，需要`EnableFilter`为`true`，每行以`- {yourXP}`的形式对标签进行选取，可以在`activeTags`文件中选取自己所需的标签，最终下载的本子至少会具有你给出的标签集中的一个标签（标签给的越少下载的本子一般会越少）
 
 ## 如何查看自己电脑的代理服务器端口(Win)
 
-Linus用户请自行探索翻墙**后**设置。对于windows用户，在你**已经开启了梯子**的情况下（既然你上了`github`那么大概率已经开了）:
+Linux用户请自行探索翻墙**后**设置。对于windows用户，在你**已经开启了梯子**的情况下（既然你上了`github`那么大概率已经开了）:
 
 1. 右键右下角工具栏网络图标，选择网络和Internet设置
 
@@ -142,4 +145,3 @@ TagBuffer: 32
 下面是整体的设计图：
 
 ![](./asset/framwork.jpg)
-
